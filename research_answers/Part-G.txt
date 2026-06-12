@@ -1,0 +1,10 @@
+Scenario: A system is running slowly.
+----------------------------------------------------------------------
+1. How would I identify resource-heavy processes? 
+Using top or htop and sort by CPU usage (Shift+P) or memory usage (Shift+M) to find which processes are consuming the most resources.
+
+2. How would I determine whether a process is suspicious? 
+Check the process name and file path for anything unfamiliar, verify which user owns it, check how long it has been running, and use ss/netstat to check for unusual network connections. Processes running from temporary directories or with unrecognized names are red flags / malicious.
+
+3. What information would I collect before terminating a process? 
+PID, PPID, command/path, owning user, start time, CPU/memory usage, and any active network connections — this information is useful for further investigation and logging

@@ -1,0 +1,8 @@
+Q: What is a Service? 
+A service is a background program managed by systemd that runs continuously or on demand, often providing core system functions without direct user interaction (e.g., SSH, networking).
+
+Q: Why are services important? 
+Services provide essential functionality such as remote access, networking, and logging that the system and users rely on to operate properly.
+
+Q: How can a stopped service affect a system? 
+Depending on the service, stopping it can disable critical functions — e.g., stopping SSH prevents remote login, and stopping NetworkManager can cause loss of network connectivity

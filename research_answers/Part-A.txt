@@ -1,0 +1,11 @@
+Q: What is a Process? 
+A process is a running instance of a program. When a program is executed, the operating system loads it into memory and manages its execution as a process.
+
+Q: What is a PID? 
+PID (Process ID) is a unique number assigned by the Linux kernel to every running process, used to identify and manage it.
+
+Q: Which process is consuming the most CPU? 
+The Xorg process is consuming 5.9% CPU
+
+Q: Which process is consuming the most Memory? 
+The Xorg process is consuming 4.5% Memory
