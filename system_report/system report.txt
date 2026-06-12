@@ -1,0 +1,7 @@
+*System Summary Report*
+--------------------------------------------
+Total RAM               -    2.9Gi  
+Available RAM         -   1.9Gi  
+Disk Usage              -    16 GiB used 
+System Uptime        -   2:47 
+Kernel Version          -  6.19.14+kali-amd64 
